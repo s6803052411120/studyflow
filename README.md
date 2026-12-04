@@ -1,7 +1,7 @@
 # StudyFlow
 
 Assignment and Lab
-Assignment and Lab Tracker..............................12345
+Assignment and Lab Tracker..............................123456
 
 ## Description
 
